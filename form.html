@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration form</title>
+  <link rel="stylesheet" href="asset/style/form.css">
+</head>
+<body>
+  <!-- sign up in section of the code  -->
+  <div class="c1">
+  <div class="container">
+    <div class="image-container">
+    </div>
+    <div class="form-container">
+      <h2>Sign in</h2>
+      <form method="POST"  action="logingVal.php">
+        <input type="email" id="email" name="email" placeholder="Email" required>
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <button type="submit">Sign in</button>
+      </form>
+    </div>
+  </div>
+  <div class="switch">
+    <p class="signinBtn">></p>
+    <p class="signinP">Sign up</p>
+  </div>
+</div>
+
+<!-- sign in section of the code  -->
+
+<div class="c2">
+  <div class="switch">
+    <p class="signupBtn"><</p>
+    <p class="signinP">Sign in</p>
+  </div>
+  <div class="container">
+    <div class="image-container">
+    </div>
+    <div class="form-container">
+      <h2>Sign Up</h2>
+    <form method = "POST" action="validation.php">
+        <input type="text" id="name" name="name" placeholder="Name" required>
+        <input type="email" id="email" name="email" placeholder="Email" required>
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+  <script src="asset/script/validation.js"></script>
+</body>
+</html>

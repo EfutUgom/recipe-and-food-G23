@@ -1,0 +1,56 @@
+<style>
+    /* CSS for the loader */
+    .loader {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    
+    .loader span {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      background-color: #000;
+      margin: 0 5px;
+      animation: loaderAnimation 1s infinite alternate;
+    }
+    
+    /* Keyframes for loader animation */
+    @keyframes loaderAnimation {
+      0% {
+        opacity: 0.5;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1.5);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Loader element -->
+  <div class="loader">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- JavaScript to hide the loader after page load -->
+      <script>
+          document.addEventListener("DOMContentLoaded", function() {
+              var loader = document.querySelector(".loader");
+              loader.style.display = "block"; // Show the loader
+  
+              // Simulating a time-consuming task
+              setTimeout(function() {
+                  loader.style.display = "none"; // Hide the loader after the task is complete
+              }, 5000); // Example: Task takes 5 seconds to complete
+  
+            //   setInterval(function() {
+            //       // This code will run at least every 1 second
+            //       console.log("Loader running...");
+            //   }, 1000);
+          });
+      </script>
+</body>
+</html>

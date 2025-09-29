@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>csc Recipes and food blog</title>
+    <link rel="stylesheet" type="text/css" href="asset/style/main.css">
+</head>
+<body>
+  <!-- loder.. -->
+  <style>
+    /* CSS for the loader */
+    .loader {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      width: 100vw;
+      position: fixed;
+      top:0;
+      background-color: #ff9900dc;
+      z-index: 100000;
+    }
+    .loader > div {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .loader span {
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      background-color: #ffffff;
+      margin: 0 10px;
+      animation: loaderAnimation 1s infinite alternate;
+    }
+    
+    /* Keyframes for loader animation */
+    @keyframes loaderAnimation {
+      0% {
+        opacity: 0.5;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1.5);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Loader element -->
+  <div class="loader">
+    <div><span></span><span></span><span></span><span></span></div>
+    
+  </div>
+
+  <!-- JavaScript to hide the loader after page load -->
+      <script>
+          document.addEventListener("DOMContentLoaded", function() {
+              var loader = document.querySelector(".loader");
+              loader.style.display = "block"; // Show the loader
+  
+              // Simulating a time-consuming task
+              setTimeout(function() {
+                  loader.style.display = "none"; // Hide the loader after the task is complete
+              }, 5000); // Example: Task takes 5 seconds to complete
+  
+            //   setInterval(function() {
+            //      // This code will run at least every 1 second
+            //       console.log("Loader running...");
+            //   }, 1000);
+          });
+      </script>
+
+
+<!-- loder... -->
+</body>
+</html>
+    <header id="header">
+        <div class="header-container">
+            <h1 class="logo">Group23 Recipes and Food Blog</h1>
+            <nav>
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#Recipes">Recipes</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                   <li><form class="logout" action="logingVal.php" method="get"><input type="submit" name="logout" value="Logout"></form></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="showcase">
+        <div class="showcase-content">
+            <h2>Welcome to Group23 Recipes and Food Blog</h2>
+            <p>Discover the best collection of mouthwatering recipes to tantalize your taste buds!</p>
+            <a href="#Recipes" class="btn">Get Started</a>
+        </div>
+    </section>
+    <section class="features">
+        <div>
+        <div class="card">
+            <img src="asset/img/chef.png" alt="icon">
+            <h3>Delicious Recipes</h3>
+            <p>Explore a vast collection of delectable recipes from various cuisines to satisfy your culinary cravings.</p>
+        </div>
+        <div class="card">
+            <img src="asset/img/seedling.png" alt="icon">
+            <h3>Healthy Options</h3>
+            <p>Discover nutritious and wholesome recipes that promote a balanced and healthy lifestyle.</p>
+        </div>
+        <div class="card">
+                <img src="asset/img/stop-watch.png" alt="icon">
+            <h3>Quick & Easy</h3>
+            <p>Find time-saving recipes with simple instructions to whip up delicious meals in no time.</p>
+        </div>
+    </div>
+    </section>
+    <section class="recipes" id="Recipes">
+      <div class="food-container">
+        <h2>Food Recipes</h2>
+        <ul id="content-list"></ul>
+      </div>
+      </section>
+      <section class="about" id="about">
+        <div class="about-container">
+          <h2>About Us</h2>
+          <p>Welcome to Group23 Recipes and Food Blog, your go-to source for delicious and mouthwatering recipes. We are passionate about creating and sharing recipes that will inspire you to explore your culinary skills and tantalize your taste buds.</p>
+          <a href="#" class="btn">Discover More</a>
+        </div>
+      </section>
+      <section class="contact" id="contact">
+        <div class="contact-container">
+          <h2>Contact Us</h2>
+          <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+      
+      <footer id="footer">
+        <div class="footer-container">
+          <p>&copy; 2023 Group23 Recipes and food blog. All rights reserved.</p>
+        </div>
+      </footer>
+      <script src="asset/script/recipe.lib.js"></script>
+    <script src="asset/script/script.js"></script>
+</body>
+</html>
